@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "lm_3dssd_model.pth",
+      "run": "lm_3dssd",
+      "sha256": "6c1b578e4dee94aaaa05b7bd5cc75b746f5eed28161e3e4b3115e540787e71ed",
+      "mb": 1.9
+    }
+  ]
+}
