@@ -10,7 +10,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| 3DSSD | `perception.detection` | supervised | from_scratch, S budget | pass | 0.780 | 1 / 1 |
+| 3DSSD | `perception.detection` | supervised | from_scratch, S budget | pass | 0.780 | 3 / 3 |
 
 ## Method
 
@@ -29,6 +29,10 @@ Value: AP (11 points), a detection is correct when its bird's-eye centre is with
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `lm_3dssd` | 0.780 | 0.002 | 0.202 | 4.282 -> 0.897 | pass |
+| 778 | `lm_3dssd_s778` | 0.772 | 0.002 | 0.202 | 4.282 -> 0.921 | pass |
+| 779 | `lm_3dssd_s779` | 0.773 | 0.002 | 0.202 | 4.291 -> 0.915 | pass |
+
+All 3 finished seeds: mean 0.775, range 0.772 - 0.780 (failed runs included).
 
 ![training loss](curve.png)
 

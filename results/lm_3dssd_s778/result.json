@@ -1,0 +1,30 @@
+{
+  "model": "lm_3dssd_s778",
+  "group": "LIDAR",
+  "stage": "S-train",
+  "metric": "AP_center_1m",
+  "value": 0.7720332255600205,
+  "baseline": 0.0018552875695732837,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.2019
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2027-01-01 21:42:06",
+  "extra": {
+    "params": 454410,
+    "light_reimplementation": true,
+    "seed": 778,
+    "data": "KITTI Object",
+    "train_min": 11.5,
+    "simple_reference": 0.0018552875695732837,
+    "peak_vram_gb": 1.84,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 4.281561361074448,
+  "last10_loss": 0.9207756134271622,
+  "steps": 5000,
+  "gpu_h": 0.195,
+  "end": "2027-01-01 21:53:47"
+}
